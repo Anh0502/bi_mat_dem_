@@ -1,0 +1,186 @@
+/* Thiết lập cơ bản và CĂN GIỮA MÀN HÌNH */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fce4ec; /* Màu hồng pastel nhẹ nhàng */
+    color: #4a148c; /* Màu tím đậm cho chữ */
+    margin: 0;
+    /* Căn giữa theo cả hai chiều */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container chính của nội dung tỏ tình */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    text-align: center;
+}
+
+/* Tiêu đề */
+h1 {
+    color: #e91e63;
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #880e4f;
+    border-bottom: 2px solid #ffc1e3;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+/* Đoạn tỏ tình nổi bật */
+.big-reveal {
+    font-size: 1.5em;
+    color: #e91e63;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Màn hình Đăng Nhập */
+#login-screen {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    width: 350px;
+    text-align: center;
+}
+
+#login-form label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #880e4f;
+}
+
+#login-form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ffc1e3;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* Nút bấm chung (Áp dụng cho nút Đăng nhập) */
+button {
+    background-color: #ff4081;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    margin-top: 15px;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #e91e63;
+    transform: scale(1.03);
+}
+
+/* Thông báo lỗi và ẩn/hiện */
+.hidden {
+    display: none !important;
+}
+
+.error-text {
+    color: red;
+    margin-top: 10px;
+    font-weight: normal;
+}
+
+/* -------------------- HIỆU ỨNG TIM RƠI -------------------- */
+#heart-rain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 100;
+}
+
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: #ff4081;
+    transform: rotate(-45deg);
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: #ff4081;
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -50%;
+    left: 0;
+}
+
+.heart::after {
+    top: 0;
+    left: 50%;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-100px) rotate(-45deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(100vh) rotate(15deg); opacity: 0; }
+}
+
+/* -------------------- ĐỊNH DẠNG NÚT PHẢN HỒI (MỚI) -------------------- */
+
+/* Để hai nút nằm cạnh nhau trong section #action-area */
+#action-area .action-button {
+    width: 48%; /* Chiếm khoảng 48% */
+    display: inline-block;
+    margin: 15px 1% 0 1%; /* Canh lề và khoảng cách */
+    padding: 15px 10px; /* Giảm padding ngang một chút */
+}
+
+/* Tùy chọn: Đổi màu nút NO */
+#no-button {
+    background-color: #9c27b0; /* Màu tím */
+}
+
+#no-button:hover {
+    background-color: #7b1fa2; /* Màu tím đậm hơn */
+}
+
+/* Định dạng cho hình ảnh trong lời tỏ tình */
+.confession-image {
+    /* Đảm bảo ảnh không vượt quá phần chứa */
+    max-width: 100%;
+    /* Giữ tỷ lệ ảnh */
+    height: auto;
+    /* Bo tròn các góc */
+    border-radius: 10px;
+    /* Khoảng cách phía dưới ảnh */
+    margin-bottom: 20px;
+    /* (Tùy chọn) Căn giữa ảnh nếu cần */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}

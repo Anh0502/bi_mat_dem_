@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gửi Riêng Cho Em Yêu ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="heart-rain"></div>
+
+<div id="login-screen">
+    <h2>Xin Chào!</h2>
+    <p>Đây là một thông điệp bí mật. Bạn có phải là người nhận không?</p>
+    <form id="login-form">
+        <label for="name">Họ và Tên (VIẾT HOA, KHÔNG DẤU, Ví dụ: NGUYEN VAN A):</label>
+        <input type="text" id="name" required placeholder="Ví dụ: NGUYEN VAN A">
+
+        <label for="dob">Ngày Sinh (DD/MM/YYYY):</label>
+        <input type="text" id="dob" required placeholder="Ví dụ: 01/01/2000">
+
+        <button type="submit">Vào Xem</button>
+        <p id="error-message" class="hidden error-text">Thông tin không đúng. Hãy thử lại.</p>
+    </form>
+</div>
+
+<div id="confession-content" class="hidden">
+    <div class="container">
+        <header>
+            <h1>Chào BABY!</h1>
+            <p>Giờ còn thức à? Game đê!</p>
+        </header>
+
+        <section id="confession-text">
+            <img src="anh1.gif" alt="Chú thỏ đáng yêu đang ăn dưa hấu" class="confession-image" id="initial-image">
+            <img src="anh2.gif" alt="Ảnh gif chơi game" class="confession-image hidden" id="game-image">
+            <img src="anh3.gif" alt="Ảnh gif buồn ngủ" class="confession-image hidden" id="sleepy-image">
+
+            <p>Sorry, để bà chờ hơi lâu. Chỉ có nhiêu đây thoi à</p>
+            <p class="big-reveal">Tớ muốn hỏi cậu một điều...</p>
+        </section>
+        <section id="action-area">
+            <p>Bà đã buồn ngủ chưa?</p>
+            <button id="yes-button" class="action-button">Chưa buồn ngủ! (Nhấn vào đây)</button>
+            <button id="no-button" class="action-button">Buồn ngủ rồi, bye! (Nhấn vào đây)</button>
+            <p id="response-message" class="hidden"></p>
+        </section>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
